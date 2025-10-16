@@ -1,0 +1,177 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background-color: #267280;
+    scroll-behavior: smooth;
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}
+.boton-reserva {
+    color: black; /* Texto negro */
+    border: 2px solid black; /* Bordes negros */
+    background-color: transparent; /* Fondo transparente */
+    padding: 10px 20px; /* Espaciado interno */
+    text-decoration: none; /* Quita el subrayado del enlace */
+    display: inline-block; /* Para que el botón respete el padding */
+    font-size: 16px; /* Tamaño de fuente */
+    font-weight: bold; /* Opcional: texto en negrita */
+    cursor: pointer; /* Cursor de mano al pasar por encima */
+}
+
+/* Quitar el contorno azul al hacer foco */
+.boton-reserva:focus {
+    outline: none;
+}
+
+/* Opcional: Efecto al pasar el ratón (hover) */
+.boton-reserva:hover {
+    background-color: rgba(0, 0, 0, 0.1); /* Fondo ligeramente gris al pasar el ratón */
+}
+.container 
+{
+    margin: 5px;
+    padding: 30px;
+}
+.conteniendo{
+   display: flex;
+   align-items: center;
+}
+.conteniendo .logo{
+width: 100px;
+margin-right: 20%;
+}
+.conteniendo video{
+    width: 850px;
+    height: auto;
+    margin-right: 60%;
+}
+main {
+  background-image: url(../multimedia/peluqueria/pexels-pavel-danilyuk-7518736.jpg);
+  background-blend-mode: overlay;
+  background-color: rgb(65, 65, 88);
+  z-index: 1;
+  width: 100%;
+  height: 740px;
+  margin: 10px;
+  padding: 10px;
+  border: 0;
+  background-repeat: no-repeat;
+  background-size: cover; /* Ajusta la imagen para cubrir todo el fondo */
+  background-position: top left;
+}
+.logo img {
+    max-width: 350px;
+    position: center;
+    vertical-align: middle;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li button {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: transparent;
+    border-color: rgb(219, 217, 203)
+}
+
+.hero-section {
+    background-image: url('hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    -webkit-text-stroke: 1px #000;
+}
+
+.hero-content p {
+   font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+    font-size: 40px;
+    margin-bottom: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    -webkit-text-stroke: 1px #000;
+    text-align: center;
+}
+
+.services-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.services-section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    -webkit-text-stroke: 1px #000;
+
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-item {
+    text-align: center;
+}
+
+.service-item img {
+    max-width: 30%;
+    margin-bottom: 20px;
+}
+
+.service-item h3 {
+    font-size: 20px;
+    margin-bottom: 40px;
+    -webkit-text-stroke: 1px #000;
+    font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.service-item p {
+    font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+    margin-bottom: 20px; ;
+    font-size: 30px ;
+    color: white;
+    -webkit-text-stroke: 1px #000;
+}
+.contenedor{
+    display: flex;
+   align-items: center;
+}
+.contenedor video{  
+   width: 850px;
+    height: auto;
+    margin-right: 10%;
+}
+.contenedor .booking-content{
+    width: 100px;
+margin-right: 5%;
+
+}

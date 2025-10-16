@@ -1,0 +1,179 @@
+body {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f77998;
+}
+
+header {
+    background-color: #ffc1cc;
+    padding: 1em;
+    text-align: center;
+}
+.logo-pastel{
+   display: flex;
+
+}
+.logo-pastel a img{
+    width: 80%;
+    height: 120px;
+   border: 10px solid #f77998;
+   border-radius: 60%;
+   margin:0;
+   background-color: white;
+   margin-left: 50px;
+    margin-top: 10px;
+}
+.logo-pastel h1{
+     color: white;
+    -webkit-text-stroke: 1px #000;
+   color: white;
+    text-decoration: none;
+    font-family: cursive;
+    font-size: 80px ;
+    padding: 0;
+    margin:0;
+    margin-left: 80px;
+    margin-top: 50px;
+}
+.videopastel{
+    display: flex;
+   
+}
+video:nth-child(1){
+    width: 17%;
+    height: 400px;
+}
+video:nth-child(2){
+    width: 60%;
+    height: 400px;
+}
+video:nth-child(3){
+    width: 17%;
+    height: 400px;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 1em;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-family: cursive;
+    font-size: 30px ;
+    margin: 0;
+}
+
+section {
+    padding: 2em;
+    text-align: center;
+}
+
+.producto {
+    background-color: white;
+    margin: 1em auto;
+    padding: 1em;
+    width: 90%;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.pan-artesanal{
+    display: flex;
+}
+.pan-artesanal img:nth-child(1){
+    width: 16%;
+    height: auto;
+    margin: 5px;
+}
+.pan-artesanal img:nth-child(2){
+    width: 25%;
+    height: auto;
+    margin: 5px;
+}
+.pan-artesanal img:nth-child(3){
+    width: 16%;
+    height: auto;
+    margin: 5px;
+}
+.pan-artesanal img:nth-child(4){
+    width: 25%;
+    height: auto;
+    margin: 5px;
+}
+.pan-artesanal img:nth-child(5){
+    width: 14%;
+    height: auto;
+    margin: 5px;
+}
+.pasteleria-tortas{
+    display: flex;
+}
+.pasteleria-tortas img:nth-child(1){
+    width: 16%;
+    height: auto;
+    margin: 5px;
+}
+.pasteleria-tortas img:nth-child(2){
+    width: 19%;
+    height: auto;
+    margin: 5px;
+}
+.pasteleria-tortas img:nth-child(3){
+    width: 15%;
+    height: auto;
+    margin: 5px;
+}
+.pasteleria-tortas img:nth-child(4){
+    width: 25%;
+    height: auto;
+    margin: 5px;
+}
+.pasteleria-tortas img:nth-child(5){
+    width: 21%;
+    height: auto;
+    margin: 5px;
+}
+.facturas{
+    display: flex;
+}
+.facturas img:nth-child(1){
+    width: 16%;
+    height: auto;
+    margin: 5px;
+}
+.facturas img:nth-child(2){
+    width: 15%;
+    height: auto;
+    margin: 5px;
+}
+.facturas img:nth-child(3){
+    width: 19%;
+    height: auto;
+    margin: 5px;
+}
+.facturas img:nth-child(4){
+    width: 25%;
+    height: auto;
+    margin: 5px;
+}
+.facturas img:nth-child(5){
+    width: 21%;
+    height: auto;
+    margin: 5px;
+}
+
+footer {
+    background-color: #ac1f42;;
+    color: white;
+    text-align: center;
+    padding: 1em;
+    bottom: 0;
+    width: 100%;
+}

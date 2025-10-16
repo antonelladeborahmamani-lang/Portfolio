@@ -1,0 +1,959 @@
+/*css de index*/
+body, html{
+  margin: 0;
+  padding: 0;
+}
+header{
+    color: green;
+    background-color: beige;
+    text-align: right;
+    width: 100%;
+    height: 164px;
+}
+header nav a{
+  text-decoration:none;
+  color: #555;
+  margin: 10px;
+}
+header button a{
+  border: none;
+  color: black;
+  padding:0;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+}
+.logo-container {
+  width: 100px; /* Ajusta el ancho según el tamaño de tu logo */
+  height: 100px; /* Ajusta la altura según el tamaño de tu logo */
+  border-radius: 50%; /* Crea la forma circular */
+  border: 5px solid green; /* Ajusta el color y grosor del borde */
+  overflow: hidden; /* Oculta la parte del logo que se salga del círculo */
+  display: flex;
+  justify-content: center; /* Centra el logo dentro del círculo */
+  align-items: center; /* Centra el logo dentro del círculo */
+}
+
+.logo-container img {
+  width: 100%; /* Asegura que el logo llene el contenedor */
+  height: 100%; /* Asegura que el logo llene el contenedor */
+  object-fit: cover; /* Ajusta la imagen para que se adapte a las dimensiones */
+}  
+ 
+
+img {
+    width: 100px;
+    height: 800;
+    object-fit: cover;
+    border-radius: 50%
+  }
+  .imagenindex {
+    width: 100%; /* Cambia el ancho de la imagen */
+    height: 640px; /* Cambia la altura de la imagen */
+    border-radius: 0%;
+    
+  }
+  footer {
+    background-color: #f8f8f8;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9em;
+    color: #555;
+    width: 100%;
+    height: 20%;
+  }
+  
+  .redes-sociales-simple h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    color: #333;
+  }
+  
+  .redes-sociales-simple ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .redes-sociales-simple li a img {
+    width: 32px; /* Define el tamaño de los iconos */
+    height: auto;
+    display: block; /* Evita espacios extra debajo de la imagen */
+  }
+h1{
+  font-weight: 900;
+  color: #000;
+  font-size: 200%;
+  font-family: "comic sans MS";
+}
+h2{
+  color: gray;
+}
+h3{
+  font-weight: 900;
+  font-size: 50px;
+}
+.ImagenChica {
+  width: 1442px;
+  height: 640px;
+  border-radius: 0%;
+
+}
+p{
+  font-family: sans-serif;
+  font-size: 20px;
+}
+.foto{
+  border-radius: 0%;
+  width: 704px;
+  height: 704px;
+  
+}
+.contenedor-textoimagen{
+  margin: 50;
+  font-size: large;
+  color: #000;
+  background-color: red;
+  display: flexbox;
+}
+.contenedor-textoimagen1{
+  width: 100px;
+  height: 200px;
+}
+input{
+  width: 378px;
+  height: 60px;
+  font-size: larger;
+}
+.contenedor-texto-imagen-index{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Cambia de espacio alrededor a espacio entre para una distribución más clara */
+    gap: 20px; /* Son 20 px que se deben tener en cuenta */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+.texto-izquierda-index {
+    /* flex-grow: 1: Permite que crezca y llene el espacio */
+/* flex-shrink: 0: Evita que se encoja por debajo de su base */
+/* flex-basis: calc(50% - 10px): Establece su tamaño inicial al 50% menos la mitad del espacio */
+    flex: 1 0 calc(50% - 10px); /* 10px es la mitad del espacio de 20px */
+    padding-right: 10px; /* Mantenga esto si desea relleno interno, pero la base flexible tiene en cuenta el espacio */
+}
+
+.texto-izquierda h1 {
+    font-size: 3em;
+    color: #333;
+    margin-top: 0;
+}
+
+/* ... (el resto de los estilos de .texto-izquierda siguen siendo los mismos) ... */
+
+.imagen-derecha {
+    flex: 1 0 calc(50% - 10px); /* La misma lógica que la anterior para el 50% menos la mitad de la diferencia */
+    text-align: center;
+    align-self: flex-start; /* Mantiene la parte superior de la imagen alineada con "HOLIS!" */
+}
+
+.imagen-derecha img {
+    width: 100%;
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    
+}
+
+/* --- Consulta de medios para pantallas más pequeñas --- */
+@media (max-width: 768px) {
+    .contenedor-texto-imagen {
+        flex-direction: column;
+        text-align: center;
+        /* Revertir el contenido justificado para el diseño de columnas */
+        justify-content: center;
+    }
+
+    .texto-izquierda,
+    .imagen-derecha {
+        flex: none; /* Restablecer flex para pantallas más pequeñas */
+        width: 100%; /* Fuerza el ancho completo cuando se apila */
+        padding: 0;
+    }
+
+    .texto-izquierda {
+        margin-bottom: 20px;
+    }
+
+    .imagen-derecha {
+        align-self: center; /* Centrar la imagen al apilarse */
+    }
+}
+/* --- Estilos Generales del Contenedor --- */
+.form-container {
+    max-width: 600px; /* Ancho máximo del formulario */
+    margin: 50px auto; /* Centra el formulario en la página y da espacio */
+    padding: 30px; /* Espacio interno alrededor del contenido */
+    background-color: #ffffff; /* Fondo blanco */
+    border-radius: 12px; /* Bordes suavemente redondeados */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* Sombra elegante para profundidad */
+    font-family: 'Arial', sans-serif; /* Fuente legible */
+    color: #333; /* Color de texto general */
+    line-height: 1.6; /* Altura de línea para mejor legibilidad */
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #4CAF50; /* Un color de acento bonito, como el verde de la esperanza */
+    margin-bottom: 15px;
+    font-size: 2.2em; /* Tamaño de título más grande */
+}
+
+.form-container p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+
+/* --- Estilos para los Grupos de Formulario (Label + Input) --- */
+.form-group {
+    margin-bottom: 20px; /* Espacio entre cada grupo de campo */
+}
+
+.form-group label {
+    display: block; /* Hace que la etiqueta ocupe su propia línea */
+    margin-bottom: 8px; /* Espacio entre la etiqueta y el campo */
+    font-weight: bold; /* Texto de la etiqueta en negrita */
+    color: #555;
+    font-size: 1em;
+}
+
+/* --- Estilos para Inputs y Texto  --- */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: calc(100% - 24px); /* Ocupa casi todo el ancho, ajustando por padding y border */
+    padding: 12px; /* Espacio interno del campo */
+    border: 1px solid #ddd; /* Borde suave */
+    border-radius: 6px; /* Bordes redondeados */
+    font-size: 1em; /* Tamaño de fuente legible */
+    color: #333;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Transición suave para interactividad */
+}
+
+.form-group input[type="text"]::placeholder,
+.form-group input[type="email"]::placeholder,
+.form-group textarea::placeholder {
+    color: #aaa; /* Color del texto del placeholder */
+    font-style: italic; /* Placeholder en cursiva */
+}
+
+/* Efecto al enfocar (clic en el campo) */
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus,
+.form-group textarea:focus {
+    border-color: #4CAF50; /* Cambia el borde a color de acento */
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.2); /* Sombra suave de enfoque */
+    outline: none; /* Elimina el contorno predeterminado del navegador */
+}
+
+/* --- Estilos para el Botón de Enviar --- */
+.submit-button {
+    display: block; /* Hace que el botón ocupe todo el ancho disponible */
+    width: 100%;
+    padding: 15px 20px;
+    background-color: #4CAF50; /* Color de fondo del botón */
+    color: white; /* Texto blanco */
+    border: none; /* Sin borde */
+    border-radius: 8px; /* Bordes redondeados */
+    font-size: 1.2em; /* Tamaño de fuente más grande */
+    font-weight: bold;
+    cursor: pointer; /* Cambia el cursor para indicar que es clicable */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Transiciones suaves */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra para el botón */
+}
+
+/* Efecto al pasar el ratón por encima del botón */
+.submit-button:hover {
+    background-color: #45a049; /* Un tono más oscuro de verde al pasar el ratón */
+    transform: translateY(-2px); /* Un ligero efecto de levantamiento */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada */
+}
+
+/* Efecto al hacer clic en el botón */
+.submit-button:active {
+    background-color: #3e8e41; /* Un tono aún más oscuro al hacer clic */
+    transform: translateY(0); /* Vuelve a su posición original */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Res Básica --- */
+@media (max-width: 768px) {
+    .form-container {
+        margin: 20px; /* Margen más pequeño en pantallas pequeñas */
+        padding: 20px;
+    }
+
+    .form-container h2 {
+        font-size: 1.8em;
+    }
+
+    .form-container p {
+        font-size: 1em;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group textarea {
+        width: calc(100% - 20px); /* Ajuste para el padding en móviles */
+        padding: 10px;
+    }
+
+    .submit-button {
+        padding: 12px 15px;
+        font-size: 1.1em;
+    }
+}
+.fondoimagen{
+  background-image: url(../multimedia/codigo.jpg);
+  width: 100%;
+  height: 640px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background-repeat: no-repeat;
+  background-size: cover; /* Ajusta la imagen para cubrir todo el fondo */
+  background-position: center center;
+  background-position: top left;
+}
+/* Fuerza el ancho completo cuando se aplica */
+main.portfolio-layout {
+    display: grid;
+    /* Define 3 columnas:
+- 1fr: Unidad flexible, ocupa 1 parte del espacio disponible
+- 2.5fr: Ocupa 2.5 partes (más grande)
+- 2.5fr: Ocupa 2.5 partes (más grande)
+Esto crea una proporción como 1:2.5:2.5, que es aproximadamente 16.6%:41.7%:41.7%
+Ajusta los valores de 1fr y 2.5fr para ajustar las proporciones (p. ej., 2fr 3fr 3fr para 25%:37.5%:37.5%)
+esto me lo dejo anotado para entender de los "grid"
+*/
+    grid-template-columns: 1.5fr 3.5fr 1.5fr;/* Probemos 1.5:3.5:3.5 para una división de aproximadamente 20%:40%:40% */
+    gap: 20px; /*Espacio entre columnas*/
+    padding: 20px; /* Relleno alrededor de todo el diseño */
+    max-width: 1400px; /* Ejemplo de ancho máximo para todo el diseño */
+    margin: 0 auto; /* Centrar el diseño en la página */
+    background-color: #fff; /* Fondo blanco para el área principal */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05); /*Sombra sutil*/
+    border-radius: 10px;
+}
+
+/* --- Estilos de columna --- */
+.sidebar-column {
+    background-color: #f5f5f5; /* Fondo más claro para la barra lateral */
+    padding: 20px;
+    border-radius: 8px;
+    /* Estilos para tu información de contacto, enlaces sociales */
+    font-size: 0.95em;
+    color: #555;
+}
+
+.sidebar-column h4 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.sidebar-column p {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar-column i {
+    margin-right: 8px;
+    color: #777;
+}
+.fab fa-whatsapp{
+ width: 23px;
+ height: 23px;
+}
+
+
+.projects-column,
+.references-column {
+    background-color: #fff; /* Fondo blanco para las columnas de contenido principal */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #eee; /* Borde claro */
+}
+
+.projects-column h2,
+.references-column h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* --- Estilos de elementos de proyecto --- */
+.project-item {
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px dashed #eee; /* Separador discontinuo */
+}
+
+.project-item:last-child {
+    border-bottom: none; /* Sin borde para el último elemento */
+}
+
+.placeholder-image {
+    /* Ejemplo de altura para la imagen de marcador de posición */
+     /* Marcador de posición gris */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100px;
+    width: 100px;
+}
+.placeholder-image[data-imagen="imagen1"] {
+background-image: url(../multimedia/pexels-tranmautritam-326501.jpg);
+}
+
+.placeholder-image[data-imagen="imagen2"] {
+background-image: url(../multimedia/identidadVisual.jpg);
+}
+
+.placeholder-image[data-imagen="imagen3"] {
+background-image: url(../multimedia/asistente\ virtual.jpg);
+}
+
+
+
+.project-item h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.project-item p {
+    font-size: 0.9em;
+    color: #666;
+}
+.imagen-porfolio-proyecto{
+    /* Ejemplo de altura para la imagen de marcador de posición */
+     /* Marcador de posición gris */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 200px;
+    width: 700px;
+}
+.imagen-porfolio-proyecto[data-imagen="imagen1"]{
+    background-image: url(../multimedia/peluqueria/Logo\ Peluquería\ Belleza\ Minimalista\ Sencillo\ Básico\ Neutro.png);
+}
+.imagen-porfolio-proyecto[data-imagen="imagen2"]{
+    background-image: url(../multimedia/pasteleria.jpg);
+}
+.imagen-porfolio-proyecto[data-imagen="imagen3"]{
+    background-image: url(../multimedia/futbol.jpg);
+}
+/* --- Estilos de elementos de referencia --- */
+.reference-item {
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px dashed #eee; /* Separador discontinuo */
+}
+.reference-item:last-child {
+    border-bottom: none; /* Sin borde para el último elemento */
+}
+
+.reference-item p { /* El texto de la cita */
+    font-style: italic;
+    color: #444;
+    margin-bottom: 15px;
+    font-size: 1.05em;
+}
+
+.person-info {
+    display: flex;
+    align-items: center;
+}
+
+.placeholder-avatar {
+    width: 40px;
+    height: 40px;
+    background-color: #bbb; /* Marcador de posición gris para avatar */
+    border-radius: 50%; /*Hazlo redondo*/
+    margin-right: 10px;
+    flex-shrink: 0; /* Evita que el avatar se contraiga */
+}
+
+.person-info h4 {
+    margin: 0;
+    color: #333;
+    font-size: 1em;
+}
+
+.person-info p {
+    margin: 0;
+    color: #777;
+    font-size: 0.85em;
+    font-style: normal; /* Anular cursiva del padre */
+}
+
+
+/* --- Diseño sensible (Importante para móviles) --- */
+@media (max-width: 992px) { /* Ajuste el punto de interrupción según sea necesario */
+    .portfolio-layout {
+        /* En pantallas medianas, tal vez la barra lateral ocupe todo el ancho y luego se apilen los proyectos/referencias */
+        grid-template-columns: 1fr; /* Diseño de una sola columna */
+        gap: 20px;
+    }
+
+    .sidebar-column {
+        padding: 20px;
+        text-align: center; /* Centrar el contenido de la barra lateral cuando tiene el ancho completo */
+    }
+    .sidebar-column p {
+        justify-content: center; /* Centrar iconos/texto en la barra lateral */
+    }
+}
+
+@media (max-width: 768px) {
+    .portfolio-layout {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .sidebar-column,
+    .projects-column,
+    .references-column {
+        padding: 15px;
+    }
+
+    .projects-column h2,
+    .references-column h2 {
+        font-size: 1.5em;
+        margin-bottom: 20px;
+    }
+}
+/* --- Contenedor de encabezado --- */
+.profile-header {
+    width: 100%;
+    /* No hay altura explícita aquí, deja que el contenido la defina */
+    position: relative; /* Importante para posicionar elementos absolutamente dentro de él */
+    overflow: hidden; /* Asegura que nada se derrame */
+    background-image: url(../multimedia/codigo.jpg); /* Fondo base para todo el bloque de encabezado */
+     width: 100%;
+  height: 200px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background-repeat: no-repeat;
+  background-size: cover; /* Ajusta la imagen para cubrir todo el fondo */
+  background-position: center center;
+  background-position: top left;
+}
+
+/* --- Área de fondo superior --- */
+.header-background {
+    width: 100%;
+    height: 104px; /* Ajuste esta altura para controlar el área gris principal */
+    /* El color de fondo gris */
+/* Si prefieres una imagen de fondo, descomentá y ajustá: */
+/* background-image: url('path/to/your/header-banner.jpg'); */
+/* background-size: cover; */
+/* background-position: center center; */
+    position: relative; /* Necesario para el posicionamiento del avatar en relación a esto */
+}
+
+/* --- Avatar --- */
+.header-avatar {
+    position: absolute; /* Posición relativa a .header-background */
+    bottom: -60px; /* Tira del avatar hacia abajo, haciendo que se superponga a la sección de abajo */
+    left: 10%; /* Ajuste según sea necesario para posicionar horizontalmente */
+    transform: translateX(-50%); /* Centra el avatar según su propio ancho */
+    width: 120px; /*Diámetro del círculo*/
+    height: 120px;
+    border-radius: 50%; /*Lo convierte en un círculo perfecto*/
+    overflow: hidden; /* Oculta partes de la imagen fuera del círculo */
+    border: 5px solid #fff; /* Borde blanco alrededor del avatar */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /*Sombra sutil*/
+    background-color: #f0f0f0; /* Fondo de reserva/marcador de posición */
+}
+
+.header-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Asegura que la imagen llene el círculo sin distorsión */
+    display: block; /* Elimina el espacio extra debajo de la imagen */
+}
+
+
+
+
+
+.header-sections-nav .nav-item:hover {
+    color: #007bff; /* Ejemplo de color al pasar el mouse */
+}
+
+/* --- Ajustes de respuesta para el encabezado --- */
+@media (max-width: 768px) {
+    .header-background {
+        height: 150px; /* Reducir la altura en pantallas más pequeñas */
+    }
+
+    .header-avatar {
+        bottom: -40px; /* Ajustar superposición */
+        left: 50%; /* Centrar el avatar completamente en pantallas pequeñas */
+        transform: translateX(-50%);
+        width: 100px; /*Avatar más pequeño*/
+        height: 100px;
+        border-width: 3px; /* Borde más pequeño */
+    }
+
+    .header-sections-nav {
+        justify-content: center; /* Centrar elementos de nav en pantallas pequeñas */
+        margin-left: 0; /*Eliminar margen izquierdo*/
+        padding-top: 50px; /*Más relleno para limpiar el avatar*/
+    }
+
+    .header-sections-nav .nav-item {
+        font-size: 1em;
+        padding: 0 10px;
+    }
+}
+/* --- Estilos globales / Restablecimientos (si aún no están en su CSS principal) --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+.services-page-main {
+    max-width: 1200px;
+    margin: 40px auto; /* Ajuste el margen superior para limpiar el encabezado */
+    padding: 20px;
+}
+
+/* --- Estilos básicos de botones (es posible que ya los tengas) --- */
+.btn-primary, .btn-secondary, .btn-dark, .btn-light {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none; /* Para etiquetas de anclaje utilizadas como botones */
+    display: inline-block; /* Para etiquetas de anclaje utilizadas como botones */
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #f0f0f0;
+    color: #555;
+    border: 1px solid #ddd;
+}
+
+.btn-dark {
+    background-color: #333;
+    color: white;
+}
+
+.btn-light {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+
+/* --- SECCIÓN 1: Lenguajes que utilizo --- */
+.section-languages {
+    margin-bottom: 60px;
+}
+
+.section-languages h2 {
+    font-size: 2.2em;
+    text-align: left;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.languages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Cuadrícula adaptable de 2 columnas */
+    gap: 30px;
+}
+
+.language-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    display: flex; /* Utilice flexbox para ícono y texto */
+    flex-direction: column; /* Icono de pila y texto */
+    align-items: flex-start; /* Alinear icono y texto a la izquierda */
+}
+
+.language-card .language-icon {
+    width: 40px; /*Tamaño del icono*/
+    height: 40px;
+    margin-bottom: 15px;
+}
+
+.language-card h3 {
+    font-size: 1.3em;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.language-card p {
+    font-size: 0.95em;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Hacer que la tarjeta JavaScript ocupe todo el ancho */
+.language-card.full-width-card {
+    grid-column: 1 / -1; /* Se extiende desde la primera hasta la última línea de la cuadrícula */
+}
+
+
+/* --- SECTION 2: Mis Servicios --- */
+.section-services {
+    margin-bottom: 60px;
+}
+
+.section-services h2 {
+    font-size: 2.2em;
+    text-align: left;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.services-grid {
+    display: flex; /* Utilice flexbox para el diseño principal de 2 columnas */
+    gap: 30px;
+    align-items: flex-start; /* Alinear elementos en la parte superior */
+}
+
+.service-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.service-card .placeholder-image {
+    width: 100%;
+    background-color: #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.large-service-card {
+    flex: 2; /* Ocupa una porción más grande de espacio */
+}
+.large-service-card .placeholder-image {
+    height: 250px; /* Imagen más alta para la tarjeta grande */
+}
+
+.small-service-card {
+    flex: 1; /* Toma una porción más pequeña, pero no se usa explícitamente aquí directamente */
+}
+.small-service-card .placeholder-image {
+    height: 120px; /* Imagen más corta para las tarjetas pequeñas */
+}
+
+.service-right-column {
+    display: flex;
+    flex-direction: column; /* Apila las dos pequeñas tarjetas de servicio */
+    gap: 30px; /* Espacio entre las dos cartas apiladas */
+    flex: 1; /* Toma una porción más pequeña, permitiendo que la tarjeta grande sea más grande */
+}
+
+.service-card h3 {
+    font-size: 1.3em;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.service-card p {
+    font-size: 0.95em;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* --- SECTION 3: Mis ultimos proyectos --- */
+.section-recent-projects {
+    background-color: #f0f0f0; /* Fondo gris para esta sección */
+    padding: 40px 20px;
+    text-align: center; /*Centrar el encabezado y el botón*/
+    border-radius: 8px;
+    margin-bottom: 60px;
+}
+
+.recent-projects-header {
+    background-color: #666; /* Gris más oscuro para la parte del encabezado */
+    padding: 40px 20px;
+    border-radius: 8px; /* Coincide con el radio del borde del contenedor exterior */
+    margin-bottom: 30px; /* Espacio entre el encabezado y la cuadrícula de proyectos */
+    text-align: center;
+}
+
+.recent-projects-header h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.recent-projects-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Valor predeterminado: columna única */
+    gap: 30px;
+}
+
+.recent-project-item {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    display: flex; /* Use flex para organizar el texto y la imagen uno al lado del otro */
+    gap: 20px;
+    align-items: center; /* Centrar el contenido verticalmente */
+    text-align: left;
+}
+
+.project-text-content {
+    flex: 1; /* Permite que el texto ocupe el espacio disponible */
+}
+
+.placeholder-image-project {
+    flex-shrink: 0; /* Evita que la imagen se encoja */
+    width: 300px; /* Ancho fijo para el marcador de posición de la imagen */
+    height: 270px; /* Altura para el marcador de posición de la imagen */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 4px;
+}
+.placeholder-image-project[data-imagen="imagen1"]{
+    background-image: url(../multimedia/peluqueria/Logo\ Peluquería\ Belleza\ Minimalista\ Sencillo\ Básico\ Neutro.png);
+}
+.placeholder-image-project[data-imagen="imagen2"]{
+    background-image: url(../multimedia/pasteleria.jpg);
+}
+.placeholder-image-project[data-imagen="imagen3"]{
+    background-image: url(../multimedia/futbol.jpg);
+}
+
+.recent-project-item h3 {
+    font-size: 1.5em;
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.recent-project-item p {
+    font-size: 0.95em;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.project-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; /* Permitir que los botones se ajusten en pantallas más pequeñas */
+}
+
+
+/* --- Ajustes responsivos --- */
+@media (max-width: 992px) {
+    .services-grid {
+        flex-direction: column; /* Servicios de pila en tabletas */
+    }
+    .large-service-card,
+    .service-right-column {
+        flex: none; /* Eliminar tamaño flexible */
+        width: 100%; /*Toma el ancho completo*/
+    }
+
+    .section-languages h2,
+    .section-services h2,
+    .section-recent-projects h2 {
+        font-size: 1.8em;
+    }
+
+    .recent-project-item {
+        flex-direction: column; /* Apilar imagen y texto en proyectos recientes */
+        text-align: center;
+    }
+    .placeholder-image-project {
+        width: 100%; /* Hacer que la imagen tenga el ancho completo cuando se apila */
+        height: 200px; /* Ajustar la altura de la imagen apilada */
+    }
+}
+
+@media (max-width: 768px) {
+    .services-page-main {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .section-languages h2,
+    .section-services h2,
+    .section-recent-projects h2 {
+        font-size: 1.6em;
+        text-align: center;
+    }
+
+    .language-card {
+        padding: 20px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .language-card .language-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+
+    .btn-primary, .btn-secondary, .btn-light {
+        width: 100%; /* Botones de ancho completo en el móvil */
+        margin-bottom: 10px; /* Espacio entre botones apilados */
+
+    }
+    .project-buttons {
+        flex-direction: column; /* Botones de pila */
+        gap: 0; /*Eliminar espacio*/
+    }
+}
+header .profile-header h2{
+    position: relative;
+    top: 10px;
+    color: wheat;
+}
